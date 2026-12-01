@@ -1,6 +1,6 @@
 # Results: Ankara (9 central districts)
 
-*Generated 2026-11-09 by `scripts/export_web.py`. Do not edit by hand.*
+*Generated 2026-12-01 by `scripts/export_web.py`. Do not edit by hand.*
 
 ## Inputs
 
@@ -8,17 +8,17 @@
 |---|---|
 | Population (WorldPop 2025, 100 m cells) | 5,324,844 |
 | Populated cells | 176,360 |
-| Population with no road within 250 m | 55,763 |
-| Walkable network (main component) | 206,992 segments, 18,884 km |
-| Drivable network (main component) | 169,050 segments |
+| Population with no road within 250 m | 55,460 |
+| Walkable network (main component) | 208,652 segments, 18,943 km |
+| Drivable network (main component) | 169,708 segments |
 | Neighbourhoods (OSM admin_level 8) | 467 (cover 99.2 % of the population) |
 | Assembly point (OSM emergency=assembly_point) | 14 |
-| Park ≥ 1000 m² (OSM leisure=park) | 2,285 |
-| School grounds (OSM amenity=school) | 1,116 |
-| Hospital (OSM amenity=hospital) | 105 |
+| Park ≥ 1000 m² (OSM leisure=park) | 2,296 |
+| School grounds (OSM amenity=school) | 1,119 |
+| Hospital (OSM amenity=hospital) | 104 |
 | Fire station (OSM amenity=fire_station) | 15 |
 
-Source files: `turkey-latest.osm.pbf` (2026-11-09); `tur_pop_2025_CN_100m_R2025A_v1.tif` (2026-11-09); `geoBoundaries-TUR-ADM2_simplified.geojson` (2026-11-09); `geoBoundaries-TUR-ADM1_simplified.geojson` (2026-11-09); `tuik-adnks-il-ilce.json` (2026-11-09); `kadikoy_mahalle_afet_toplanma_alanlari.csv` (2026-11-09); `kadikoy_kisi_basi_toplanma_alani.xlsx` (2026-11-09)
+Source files: `turkey-latest.osm.pbf` (2026-12-01); `tur_pop_2025_CN_100m_R2025A_v1.tif` (2026-12-01); `geoBoundaries-TUR-ADM2_simplified.geojson` (2026-12-01); `geoBoundaries-TUR-ADM1_simplified.geojson` (2026-12-01); `tuik-adnks-il-ilce.json` (2026-12-01); `kadikoy_mahalle_afet_toplanma_alanlari.csv` (2026-12-01); `kadikoy_kisi_basi_toplanma_alani.xlsx` (2026-12-01)
 
 ## Whole study area
 
@@ -26,12 +26,12 @@ Share of the population that reaches the target within the given time, and the p
 
 | Target | ≤ 5 min | ≤ 10 min | ≤ 15 min | not reached ≤ 60 min* | median (min) |
 |---|---|---|---|---|---|
-| Walk to the nearest assembly-area candidate (park, school or assembly point) | 72.3 % | 86.7 % | 90.3 % | 3.4 % | 2.9 |
+| Walk to the nearest assembly-area candidate (park, school or assembly point) | 72.4 % | 86.7 % | 90.4 % | 3.4 % | 2.9 |
 | Walk to a mapped assembly point | 0.2 % | 0.5 % | 0.8 % | 96.5 % | > 60 |
-| Walk to a park ≥ 1000 m² | 63.4 % | 83.1 % | 88.3 % | 3.7 % | 3.7 |
-| Walk to school grounds | 44.7 % | 76.6 % | 85.2 % | 4.0 % | 5.5 |
-| Drive to the nearest hospital | 82.7 % | 94.8 % | 96.6 % | 0.8 % | 2.6 |
-| Fire engine from the nearest station | 42.6 % | 86.7 % | 96.2 % | 0.8 % | 5.5 |
+| Walk to a park ≥ 1000 m² | 63.6 % | 83.2 % | 88.4 % | 3.6 % | 3.6 |
+| Walk to school grounds | 44.8 % | 76.7 % | 85.3 % | 4.0 % | 5.5 |
+| Drive to the nearest hospital | 82.7 % | 94.8 % | 96.6 % | 0.8 % | 2.7 |
+| Fire engine from the nearest station | 43.0 % | 86.8 % | 96.2 % | 0.8 % | 5.5 |
 
 \* includes population with no road within the snapping distance.
 
@@ -41,15 +41,15 @@ Sorted by the share of people within a 10-minute walk of an assembly-area candid
 
 | District | population | walk ≤ 10 min | walk median | hospital ≤ 10 min (car) | hospital median | fire engine ≤ 10 min | fire median |
 |---|---|---|---|---|---|---|---|
-| Gölbaşı | 154,462 | 49.9 % | 10 | 66.0 % | 6.1 | 54.3 % | 9.4 |
-| Sincan | 589,344 | 73.6 % | 2.9 | 84.7 % | 2.7 | 84.8 % | 4.7 |
+| Gölbaşı | 154,462 | 50.1 % | 9.9 | 66.0 % | 6.1 | 54.4 % | 9.4 |
+| Sincan | 589,344 | 73.6 % | 2.9 | 84.7 % | 2.7 | 84.9 % | 4.7 |
 | Etimesgut | 620,081 | 81.3 % | 2.7 | 94.8 % | 3.5 | 87.0 % | 7.9 |
-| Yenimahalle | 735,554 | 83.8 % | 3.2 | 98.2 % | 3.1 | 94.0 % | 5.2 |
+| Yenimahalle | 735,554 | 83.8 % | 3.2 | 98.3 % | 3.1 | 94.0 % | 5.2 |
 | Pursaklar | 166,893 | 88.2 % | 2.6 | 91.2 % | 3.6 | 44.9 % | 10.3 |
-| Mamak | 697,829 | 89.7 % | 3.1 | 95.6 % | 2.8 | 77.0 % | 7.2 |
-| Çankaya | 965,761 | 91.0 % | 3 | 97.5 % | 2.2 | 92.7 % | 4.9 |
-| Altındağ | 432,666 | 91.3 % | 2.9 | 97.4 % | 2.8 | 84.2 % | 4.7 |
-| Keçiören | 962,253 | 97.6 % | 2.4 | 99.1 % | 2.1 | 96.7 % | 4.3 |
+| Mamak | 697,829 | 89.7 % | 3.1 | 95.6 % | 2.8 | 77.1 % | 7.2 |
+| Çankaya | 965,761 | 91.0 % | 3 | 97.6 % | 2.2 | 92.8 % | 4.9 |
+| Altındağ | 432,666 | 91.4 % | 2.9 | 97.3 % | 2.8 | 84.2 % | 4.7 |
+| Keçiören | 962,253 | 97.5 % | 2.3 | 99.1 % | 2.1 | 96.8 % | 4.3 |
 
 ## Neighbourhoods with the weakest walking access
 
@@ -60,19 +60,19 @@ Sorted by the share of residents within a 10-minute walk of an assembly-area can
 | Neighbourhood | district | population | walk ≤ 10 min | walk median | fire median | candidate m² / person |
 |---|---|---|---|---|---|---|
 | Malıköy Başkent OSB Mahallesi | Sincan | 22,980 | 0.0 % | > 60 | 4 | 0 |
-| Ahi Evran OSB Mahallesi | Sincan | 39,463 | 13.5 % | 25.4 | 6.4 | 0.36 |
+| Ahi Evran OSB Mahallesi | Sincan | 39,463 | 13.5 % | 25.4 | 6.2 | 0.36 |
 | İvedikköy Mahallesi | Yenimahalle | 23,023 | 16.8 % | 24.2 | 9.5 | 0.79 |
 | Erler Mahallesi | Etimesgut | 30,179 | 17.8 % | 25.6 | 10 | 1.49 |
 | Bahçekapı Mahallesi | Etimesgut | 64,837 | 25.4 % | 22.1 | 7.5 | 1.59 |
 | Gazi Mahallesi | Yenimahalle | 32,281 | 31.1 % | 14.8 | 6.8 | 26.9 |
 | Saraycık Mahallesi | Sincan | 12,131 | 31.9 % | 15.9 | 8 | 2.55 |
 | Macun Mahallesi | Yenimahalle | 17,494 | 34.6 % | 14.5 | 5.1 | 1.12 |
-| Çiğiltepe Mahallesi | Mamak | 11,579 | 46.7 % | 11.2 | 6.9 | 0.39 |
+| Çiğiltepe Mahallesi | Mamak | 11,579 | 46.7 % | 11.2 | 7.1 | 0.39 |
 | Beytepe Mahallesi | Çankaya | 11,936 | 47.6 % | 10.3 | 7.6 | 5.95 |
 | Ahlatlıbel Mahallesi | Çankaya | 11,503 | 48.5 % | 11.1 | 10.8 | 34.37 |
-| Devlet Mahallesi | Çankaya | 26,900 | 50.3 % | 9.9 | 7.5 | 16.94 |
-| Adalet Mahallesi | Sincan | 11,235 | 52.7 % | 9.5 | 13.3 | 0.51 |
-| Üniversiteler Mahallesi | Çankaya | 39,014 | 54.0 % | 9.2 | 10.1 | 8.51 |
+| Devlet Mahallesi | Çankaya | 26,900 | 50.3 % | 9.9 | 7.6 | 16.94 |
+| Adalet Mahallesi | Sincan | 11,235 | 52.7 % | 9.5 | 13.1 | 0.51 |
+| Üniversiteler Mahallesi | Çankaya | 39,014 | 54.4 % | 9.2 | 10.1 | 8.51 |
 | Etiler Mahallesi | Etimesgut | 15,395 | 54.4 % | 9.1 | 8.9 | 3.52 |
 
 ### All neighbourhoods (≥ 1,000 residents)
@@ -104,15 +104,15 @@ Every resident walks the shortest route to the nearest assembly-area candidate; 
 | 2500. Cadde | Etimesgut | 9,046 |
 | 2551. Cadde | Etimesgut | 7,439 |
 | 3890. Cadde | Yenimahalle | 6,990 |
+| Türkistan Cadde | Sincan | 6,750 |
 | Altınay Caddesi | Altındağ | 6,494 |
-| 158 Sokak | Yenimahalle | 6,425 |
 | Cennet Sokak | Keçiören | 6,412 |
 | 846. Cadde | Mamak | 6,259 |
-| 153 Caddesi | Yenimahalle | 6,241 |
 | Ayrık Sokak | Keçiören | 5,863 |
-| 32. Sokak | Yenimahalle | 5,770 |
-| 33. Sokak | Yenimahalle | 5,345 |
+| 158 Sokak | Yenimahalle | 5,856 |
+| 153 Caddesi | Yenimahalle | 5,671 |
 | Kayaş Caddesi | Mamak | 5,288 |
+| Recep Demirci Sokak | Keçiören | 5,245 |
 
 ## Check: WorldPop vs TÜİK district totals
 
@@ -138,9 +138,9 @@ Kadıköy Municipality publishes the number and surface of its official assembly
 |---|---|---|
 | Neighbourhoods | 21 | 21 matched by name |
 | Assembly areas / candidates | 150 | 226 |
-| Surface (m²) | 1,160,402 | 1,658,872 |
+| Surface (m²) | 1,160,402 | 1,658,222 |
 | Rank correlation of surface (Spearman) |  | 0.63 |
-| Population (official 2022 / WorldPop 2025) | 483,064 | 487,528 |
+| Population (official 2022 / WorldPop 2025) | 483,064 | 487,529 |
 | Rank correlation of population (Spearman) |  | 0.95 |
 
 <details><summary>Per neighbourhood</summary>
@@ -148,9 +148,9 @@ Kadıköy Municipality publishes the number and surface of its official assembly
 | Neighbourhood | official areas | official m² | OSM candidates | OSM m² | official pop. 2022 | WorldPop 2025 |
 |---|---|---|---|---|---|---|
 | ACIBADEM | 14 | 100,119 | 11 | 67,446 | 29,563 | 26,953 |
-| BOSTANCI | 15 | 40,313 | 22 | 71,031 | 33,638 | 33,816 |
+| BOSTANCI | 15 | 40,313 | 22 | 71,000 | 33,638 | 33,648 |
 | CADDEBOSTAN | 5 | 101,060 | 11 | 221,326 | 21,058 | 28,889 |
-| CAFERAĞA | 4 | 66,511 | 16 | 193,196 | 22,347 | 20,749 |
+| CAFERAĞA | 4 | 66,511 | 16 | 193,179 | 22,347 | 20,749 |
 | DUMLUPINAR | 4 | 23,773 | 7 | 42,757 | 10,185 | 13,019 |
 | ERENKÖY | 4 | 27,098 | 8 | 31,032 | 35,530 | 31,990 |
 | EĞİTİM | 6 | 175,287 | 6 | 193,314 | 14,204 | 18,401 |
@@ -158,14 +158,14 @@ Kadıköy Municipality publishes the number and surface of its official assembly
 | FENERYOLU | 8 | 16,459 | 6 | 11,856 | 26,542 | 23,347 |
 | FİKİRTEPE | 1 | 851.86 | 1 | 2,887 | 12,390 | 11,092 |
 | GÖZTEPE | 11 | 146,651 | 19 | 175,539 | 40,858 | 39,643 |
-| HASANPAŞA | 6 | 86,531 | 8 | 60,294 | 16,564 | 12,874 |
-| KOZYATAĞI | 12 | 24,223 | 8 | 24,395 | 37,743 | 34,372 |
+| HASANPAŞA | 6 | 86,531 | 8 | 59,662 | 16,564 | 12,874 |
+| KOZYATAĞI | 12 | 24,223 | 8 | 24,426 | 37,743 | 34,541 |
 | KOŞUYOLU | 10 | 53,307 | 11 | 41,034 | 6,912 | 10,839 |
 | MERDİVENKÖY | 13 | 138,830 | 15 | 42,256 | 32,395 | 30,042 |
 | ON DOKUZ MAYIS | 12 | 79,855 | 19 | 108,693 | 32,752 | 31,415 |
 | OSMANAĞA | 3 | 24,637 | 5 | 28,375 | 8,652 | 11,374 |
 | RASİMPAŞA | 3 | 4,701 | 3 | 4,408 | 13,369 | 13,410 |
-| SAHRAYICEDİT | 10 | 34,469 | 19 | 60,553 | 31,423 | 28,175 |
+| SAHRAYICEDİT | 10 | 34,469 | 19 | 60,552 | 31,423 | 28,175 |
 | SUADİYE | 4 | 3,681 | 12 | 88,338 | 27,120 | 29,579 |
 | ZÜHTÜPAŞA | 1 | 2,657 | 4 | 9,765 | 8,414 | 10,683 |
 
